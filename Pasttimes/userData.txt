@@ -1,0 +1,5 @@
+John Doe|john.doe@abc.co.za|29ef52e7563626a96cea7f4b4085c124|johndoe|1|0
+Jane Smith|jane.smith@example.com|5f4dcc3b5aa765d61d8327deb882cf99|janesmith|1|0
+Admin User|admin@clothing.store|5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8|admin|1|1
+Michael Johnson|m.johnson@email.com|c20ad4d76fe97759aa27a0c99bff6710|mjohnson|1|0
+Sarah Williams|sarah.w@mail.com|d41d8cd98f00b204e9800998ecf8427e|sarahw|0|0
